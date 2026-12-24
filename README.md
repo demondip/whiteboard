@@ -1,5 +1,7 @@
 # Whiteboard Pro | Excalidraw Studio
 
+**Live App:** https://demondip.github.io/whiteboard/
+
 A zero-build, single-file browser whiteboard and presentation studio built with HTML5 Canvas, featuring Excalidraw-inspired hand-drawn vector graphics, multi-board & slide management, PDF/PPTX presentation mode, and local-first auto-save.
 
 ---
@@ -63,9 +65,9 @@ A zero-build, single-file browser whiteboard and presentation studio built with 
 
 ## Getting Started
 
-No build step or server required:
-
-1. Clone or download this repository.
-2. Open `index.html` directly in any modern desktop or mobile browser (Chrome, Edge, Firefox, Safari).
+- **Use Online:** Open https://demondip.github.io/whiteboard/ directly in your browser.
+- **Run Locally** *(no build step or server required)*:
+  1. Clone or download this repository.
+  2. Open `index.html` directly in any modern desktop or mobile browser (Chrome, Edge, Firefox, Safari).
 
 *(Internet access is only needed on first load for external CDNs: Lucide Icons, PDF.js, JSZip, and Google Fonts).*
